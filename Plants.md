@@ -1,1 +1,33 @@
-Plants will go here
+All the herbs in the MobHunter:
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/antidote_herb.png) [[Antidote Herb]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/dragonvine.png) [[Dragonvine]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/felvine.png) [[Felvine]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/fire_herb.png) [[Fire Herb]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/gloamgrass_root.png) [[Gloamgrass Root]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/herb.png) [[Herb]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/hot_pepper.png) [[Hot Pepper]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/ivy.png) [[Ivy]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/sap_plant.png) [[Sap Plant]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/sleep_herb.png) [[Sleep Herb]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/snow_herb.png) [[Snow Herb]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/tough_dragonvine.png) [[Tough Dragonvine]]
+
+All the mushrooms in the MobHunter:
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/blue_mushroom.png) [[Blue Mushroom]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/dragon_toadstool.png) [[Dragon Toadstool]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/exciteshroom.png) [[Exciteshroom]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/mopeshroom.png) [[Mopeshroom]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/nitroshroom.png) [[Nitroshroom]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/parashroom.png) [[Parashroom]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/toadstool.png) [[Toadstool]]
+
+All the berries in the MobHunter:
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/adamant_seed.png) [[Adamant Seed]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/bomberry.png) [[Bomberry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/dragonfell_berry.png) [[Dragonfell Berry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/latchberry.png) [[Latchberry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/might_seed.png) [[Might Seed]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/needleberry.png) [[Needleberry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/nulberry.png) [[Nulberry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/paintberry.png) [[Paintberry]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/scatternut.png) [[Scatternut]]
