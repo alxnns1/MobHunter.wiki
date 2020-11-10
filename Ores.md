@@ -1,1 +1,17 @@
-Ores will go here
+All the ores in the MobHunter:
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/bealite_ingot.png) [[Bealite Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/carbalite_ingot.png) [[Carbalite Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/dragonite_ingot.png) [[Dragonite Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/earth_crystal.png) [[Earth Crystal]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/eltalite_ingot.png) [[Eltalite Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/firecell_stone.png) [[Firecell Stone]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/firestone.png) [[Firestone]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/fucium_ingot.png) [[Fucium Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/ice_crystal.png) [[Ice Crystal]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/lightcrystal.png) [[Lightcrystal]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/machalite_ingot.png) [[Machalite Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/meldspar_ingot.png) [[Meldspar Ore]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/novacrystal.png) [[Novacrystal]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/purecrystal.png) [[Purecrystal]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/allfire_stone.png) [[Allfire Stone]]
+* ![](https://github.com/alxnns1/MobHunter/blob/main/src/main/resources/assets/mobhunter/textures/item/ultimas_crystal.png) [[Ultimas Crystal]]
